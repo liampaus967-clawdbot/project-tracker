@@ -1,0 +1,38 @@
+{
+  "name": "Sandy Research System",
+  "version": "1.0",
+  "topics": {
+    "geospatial_tech": {
+      "keywords": ["GIS", "geospatial", "mapbox", "maplibre", "QGIS", "PostGIS", "vector tiles", "PMTiles"],
+      "x_accounts": ["mapbox", "feltmaps", "protomaps", "ABORUSGS", "qaboris", "nyc_data"],
+      "sites": ["geoconnexion.com", "geoweeknews.com", "esri.com/arcgis-blog"]
+    },
+    "outdoor_recreation": {
+      "keywords": ["fishing app", "outdoor recreation tech", "angling technology", "paddling app"],
+      "x_accounts": ["onXmaps", "Fishbrain", "CalTrout", "TroutUnlimited"],
+      "competitors": ["onX Fish", "Fishbrain", "Navionics", "FishAngler"]
+    },
+    "hydrology_data": {
+      "keywords": ["NHD", "hydrography", "water quality data", "USGS water", "stream flow"],
+      "x_accounts": ["ABORUSGS", "EPA", "NOAA"],
+      "data_sources": ["waterdata.usgs.gov", "epa.gov/waterdata"]
+    },
+    "mapping_tools": {
+      "keywords": ["Mapbox GL JS", "MapLibre", "deck.gl", "Leaflet", "tippecanoe", "PMTiles"],
+      "x_accounts": ["Mapbox", "maplibre", "deckgl"],
+      "blogs": ["blog.mapbox.com", "protomaps.com/blog"]
+    },
+    "open_data": {
+      "keywords": ["open data", "state GIS", "fisheries data", "public datasets"],
+      "portals": ["data.gov", "hub.arcgis.com", "data-wi-dnr.opendata.arcgis.com"]
+    }
+  },
+  "schedule": {
+    "full_scan": "daily",
+    "quick_check": "6h"
+  },
+  "output": {
+    "channel": "discord",
+    "recipient": "user:1241217032305901609"
+  }
+}
